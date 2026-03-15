@@ -1,0 +1,30 @@
+# Real Data Folders ignored to protect student privacy
+input/
+output/
+Backup cargas previas/
+Pre archivo banner/
+Proyeccion Programs/
+
+# Ignore root-level raw files, notebooks, and notes
+*.xlsx
+*.csv
+*.ipynb
+*.png
+.ipynb_checkpoints/
+guia.txt
+"Components a desactivar.txt"
+
+# Environment files
+.env
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Virtual Environments
+venv/
+.venv/
+env/

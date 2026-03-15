@@ -1,0 +1,7 @@
+Components a desactivar para workspace horarios 1er semestre:
+
+- ESL0001/2/3, ARL1001, ARL1002 y ESP1001 a las 1730
+- TODOS los cursos asincrónicos
+- Modulo 2 de inglés
+- TODOS los virtuales sincrónicos
+
