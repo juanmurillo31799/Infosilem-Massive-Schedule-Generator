@@ -12,7 +12,7 @@ Proyeccion Programs/
 *.png
 .ipynb_checkpoints/
 guia.txt
-"Components a desactivar.txt"
+Components a desactivar.txt
 
 # Environment files
 .env
